@@ -1,0 +1,23 @@
+{
+	"name": "LS_AzureSql_metatdata",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "caresync-centralindia.database.windows.net",
+			"database": "caresyncDB-001",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "ashish001",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "AzureSQLMetadata"
+			}
+		}
+	}
+}
